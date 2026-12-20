@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey there, I'm Quartz533
 
-<!--
-**Quartz533/Quartz533** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code. Coffee. Repeat. Frontend engineer.
 
-Here are some ideas to get you started:
+**Tech I use:** Rust & WebAssembly, TypeScript & Node.js, Zig, JavaScript & Node.js, Rust, C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 📚 Learning PHP and SQL
+- 🔨 Building my dotfiles
+
+### Who am I
+
+- 🎯 Interested in self-hosting and performance
+- 🗣️ Speaks Thai, Mandarin & a bit of Vietnamese
+- 🌱 Learning Italian and Latvian
+
+_Always happy to talk shop._
